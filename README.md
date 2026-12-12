@@ -1,4 +1,4 @@
-# tropical ai — Open-Source Homework, Revision & Exam Paper Platform
+# Tropical AI — Open-Source Homework, Revision & Exam Paper Platform
 
 Welcome! **OpenStudy** is a free, open-source toolkit you can self-host for students and study communities. It includes a **Discord bot**, a **clean web dashboard**, a **multi-provider AI Token Fleet** (NVIDIA, Gemini, Groq, OpenAI), and **browser automation** for 13+ learning platforms.
 

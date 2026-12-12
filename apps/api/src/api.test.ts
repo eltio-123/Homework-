@@ -169,7 +169,7 @@ describe("API Server Security Smoke Check", () => {
       const me = (await (await fetch(`http://127.0.0.1:${port}/api/me`)).json()) as {
         config: { brandName: string; mcpEnabled: boolean; enabledPlatforms: string[] };
       };
-      expect(me.config.brandName).toBe("OpenStudy");
+      expect(me.config.brandName).toBe("Tropical AI");
       expect(me.config.mcpEnabled).toBe(true);
       expect(me.config.enabledPlatforms.length).toBeGreaterThanOrEqual(13);
 

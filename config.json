@@ -1,5 +1,5 @@
 {
-  "brandName": "OpenStudy",
+  "brandName": "Tropical AI",
   "port": 3000,
   "publicBaseUrl": "http://localhost:3000",
   "premiumMode": "paywall",
